@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ติดต่อ | ณัฐธิดา</title><script src="https://cdn.tailwindcss.com/3.4.17"></script><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@600;700&display=swap" rel="stylesheet"></head><body data-page="contact" class="bg-ink text-slate-200 font-sans"><div id="nav"></div>
+<main class="max-w-6xl mx-auto px-4 py-12">
+<h1 class="font-serif text-3xl text-white mb-8">ติดต่อ</h1>
+<div class="grid md:grid-cols-2 gap-10">
+<div>
+<ul class="space-y-3 text-slate-300">
+<li>✉️ อีเมล: nattida.portfolio@email.com</li><li>📞 โทร: 081-234-5678</li><li>💬 Line: @nattida.s</li><li>📷 Instagram: @nattida.codes</li></ul>
+<!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png (ตัวอย่างนี้สร้างจากบริการ QR ออนไลน์ ไม่ใช่ Unsplash) -->
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~nattida.s" alt="QR Code Line" class="mt-6 w-40 h-40 rounded-xl bg-white p-2">
+<p class="text-sm text-slate-400 mt-2">สแกนเพื่อเพิ่มเพื่อนใน Line</p></div>
+<form id="cf" class="bg-panel border border-line rounded-2xl p-6 space-y-4">
+<label class="block text-sm">ชื่อ<input required class="mt-1 w-full rounded-lg bg-ink border border-line px-3 py-2 text-white"></label>
+<label class="block text-sm">อีเมล<input required type="email" class="mt-1 w-full rounded-lg bg-ink border border-line px-3 py-2 text-white"></label>
+<label class="block text-sm">ข้อความ<textarea required rows="5" class="mt-1 w-full rounded-lg bg-ink border border-line px-3 py-2 text-white"></textarea></label>
+<button class="px-5 py-3 rounded-lg bg-sand text-ink font-semibold hover:brightness-110">ส่งข้อความ</button>
+<p id="ok" class="hidden text-sm text-sand">ส่งข้อความแล้ว ขอบคุณที่ติดต่อ (ตัวอย่างนี้ยังไม่ได้เชื่อมระบบส่งจริง)</p></form>
+</div></main>
+<div id="foot"></div><script src="layout.js"></script>
+<script>cf.onsubmit=e=>{e.preventDefault();ok.classList.remove('hidden');cf.reset()}</script></body></html>
